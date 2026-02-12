@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.budgettracker.app-mergeDebugResources-37:/layout/item_expense.xml",
+        "source": "com.example.budgettracker.app-main-40:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-mergeDebugResources-37:/layout/activity_budget_tracker.xml",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_budget_tracker.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-mergeDebugResources-37:/layout/activity_charts.xml",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_charts.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-mergeDebugResources-37:/layout/activity_expense_list.xml",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_expense_list.xml"
+    }
+]

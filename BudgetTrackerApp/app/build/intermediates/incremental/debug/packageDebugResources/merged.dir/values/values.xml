@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#10B981</color>
+    <color name="background">#F8FAFC</color>
+    <color name="black">#FF000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="error">#EF4444</color>
+    <color name="gradient_end">#EC4899</color>
+    <color name="gradient_start">#6366F1</color>
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="secondary">#EC4899</color>
+    <color name="success">#10B981</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="warning">#F59E0B</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Bütçe Takip Uygulaması</string>
+    <style name="Base.Theme.BudgetTrackerApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+    <style name="Theme.BudgetTrackerApp" parent="Base.Theme.BudgetTrackerApp"/>
+    <style name="Theme.BudgetTrackerApp.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+    <style name="Theme.BudgetTrackerApp.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+</resources>

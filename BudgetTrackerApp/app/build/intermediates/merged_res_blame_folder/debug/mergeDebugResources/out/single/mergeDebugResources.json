@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/xml_backup_rules.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/layout_activity_expense_list.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_expense_list.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/layout_item_expense.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/layout_activity_budget_tracker.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_budget_tracker.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/layout_activity_charts.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/layout/activity_charts.xml"
+    },
+    {
+        "merged": "com.example.budgettracker.app-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.budgettracker.app-main-40:/xml/data_extraction_rules.xml"
+    }
+]
